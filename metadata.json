@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FlexBuddy - Gym Partner Finder",
+  "description": "A high-energy social app to find the perfect workout partner. Swipe to match, search for specific fitness goals, and manage workout requests.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
